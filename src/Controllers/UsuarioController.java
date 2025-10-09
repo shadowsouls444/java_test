@@ -13,8 +13,12 @@ public class UsuarioController {
 
     }
     
-    public boolean registro(String usuario, String correo, String password){
+    public boolean registro(String usuario, String correo, String password) {
         return usuarioService.registrarUsuario(usuario, correo, password);
+    }
+
+    public String getMensaje() {
+        return usuarioService.getMensaje();
     }
 
 }

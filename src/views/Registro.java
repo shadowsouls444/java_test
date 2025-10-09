@@ -1,19 +1,19 @@
 
 import Controllers.UsuarioController;
+import java.awt.Color;
 
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-
 /**
  *
  * @author Angel
  */
 public class Registro extends javax.swing.JFrame {
-    
+
     UsuarioController usuarioController = new UsuarioController();
-    
+
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Registro.class.getName());
 
     /**
@@ -21,6 +21,8 @@ public class Registro extends javax.swing.JFrame {
      */
     public Registro() {
         initComponents();
+
+        lblMensaje.setVisible(false);
     }
 
     /**
@@ -40,6 +42,7 @@ public class Registro extends javax.swing.JFrame {
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
         jLabel4 = new javax.swing.JLabel();
+        lblMensaje = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -59,6 +62,8 @@ public class Registro extends javax.swing.JFrame {
         jLabel3.setText("Correo");
 
         jLabel4.setText("Contrasena");
+
+        lblMensaje.setText("jLabel5");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -80,7 +85,9 @@ public class Registro extends javax.swing.JFrame {
                             .addComponent(txtContrasena)))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(314, 314, 314)
-                        .addComponent(btnRegistrarse)))
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lblMensaje)
+                            .addComponent(btnRegistrarse))))
                 .addContainerGap(297, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
@@ -102,20 +109,32 @@ public class Registro extends javax.swing.JFrame {
                     .addComponent(jLabel4))
                 .addGap(18, 18, 18)
                 .addComponent(btnRegistrarse)
-                .addContainerGap(116, Short.MAX_VALUE))
+                .addGap(37, 37, 37)
+                .addComponent(lblMensaje)
+                .addContainerGap(63, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnRegistrarseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRegistrarseActionPerformed
-        
-        String usuario = txtUser.toString();
-        String correo = txtCorreo.toString();
-        String password = txtContrasena.toString();
-        
-        usuarioController.registro(usuario, correo, password);
-        
+
+        String usuario = txtUser.getText();
+        String correo = txtCorreo.getText();
+        String password = txtContrasena.getText();
+
+        boolean exito = usuarioController.registro(usuario, correo, password);
+        String mensaje = usuarioController.getMensaje();
+
+        lblMensaje.setText(mensaje);
+        lblMensaje.setVisible(true);
+
+        if (exito) {
+            lblMensaje.setForeground(Color.BLUE);
+        } else {
+            lblMensaje.setForeground(Color.RED);
+        }
+
     }//GEN-LAST:event_btnRegistrarseActionPerformed
 
     /**
@@ -149,6 +168,7 @@ public class Registro extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel lblMensaje;
     private javax.swing.JTextField txtContrasena;
     private javax.swing.JTextField txtCorreo;
     private javax.swing.JTextField txtUser;
