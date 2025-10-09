@@ -3,14 +3,10 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/src/Models/Usuario.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/src/Main.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/test/JUnitTestUsuario.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/src/DB/DataBase.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/src/Controllers/UsuarioController.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/test/JUnitModels.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/test/JUnitControllers.java</file>
-            <file>file:/C:/Users/ANGEL/Documents/NetBeansProjects/Test/src/Services/UsuarioService.java</file>
+            <file>file:/C:/Users/Angel/Desktop/java_test/src/Main.java</file>
+            <file>file:/C:/Users/Angel/Desktop/java_test/src/Controllers/UsuarioController.java</file>
+            <file>file:/C:/Users/Angel/Desktop/java_test/src/Services/UsuarioService.java</file>
+            <file>file:/C:/Users/Angel/Desktop/java_test/src/views/Registro.java</file>
         </group>
     </open-files>
 </project-private>
